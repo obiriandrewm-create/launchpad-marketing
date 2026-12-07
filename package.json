@@ -26,12 +26,12 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
-    "axe-core": "^4.9.1",
-    "playwright": "^1.65.1",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.11",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.2",
     "pngjs": "^7.0.0",
     "style-dictionary": "^5.8.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
